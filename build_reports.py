@@ -20,7 +20,7 @@ from docx.shared import Inches, Pt, RGBColor
 
 import pipeline as p
 
-AUTHOR = "Gaurav Yadav"
+AUTHOR = "Gaurav Kumar Yadav"
 TITLE = "Care Transition Efficiency & Placement Outcome Analytics"
 OUT = Path(__file__).parent / "reports"
 FIG = OUT / "figures"
