@@ -3,6 +3,8 @@
 Internship project for Unified Mentor. It measures how efficiently children move
 through the HHS Unaccompanied Alien Children Program: CBP custody → HHS care → discharge.
 
+**Live dashboard:** https://gaurav-care-transition.streamlit.app
+
 ## Run the dashboard
 
 Windows: double-click `run.bat`. The first run installs the libraries.
